@@ -1,0 +1,39 @@
+{
+  "name": "rhino-sock-oc",
+  "version": "0.1.0",
+  "description": "OpenCode plugin: drive a live Rhino 3D CAD instance (Rhino 7 / IronPython 2.7) over one plain TCP JSON socket — the OpenCode counterpart of the rhino-sock-skill pi capability package.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/3DAlgoLab/rhino-sock-oc"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "rhino",
+    "rhinocommon",
+    "cad",
+    "3d",
+    "socket",
+    "ironpython"
+  ],
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@opencode/plugin": "^2.3.0"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.5.0",
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}
