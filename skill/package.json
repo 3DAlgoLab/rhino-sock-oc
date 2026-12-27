@@ -1,0 +1,24 @@
+{
+  "name": "@3dalgolab/rhino-sock-skill",
+  "version": "0.2.1",
+  "description": "Drive a live Rhino 3D CAD instance (Rhino 7 / IronPython 2.7) over one plain TCP JSON socket \u2014 pi/Prime Agent capability package providing the rhino-sock-skill agent skill.",
+  "keywords": [
+    "pi-package",
+    "rhino",
+    "rhinocommon",
+    "cad",
+    "3d",
+    "socket",
+    "ironpython"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/3DAlgoLab/rhino-sock-skill"
+  },
+  "pi": {
+    "skills": [
+      "./"
+    ]
+  }
+}

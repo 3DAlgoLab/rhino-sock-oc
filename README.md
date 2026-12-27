@@ -75,19 +75,17 @@ Individual tool calls can override `host`/`port` per call.
 
 ## The skill
 
-The agent-facing guidance lives in the companion skill
-`rhino-sock-skill` (same name as the pi package's skill): the payload
-rules, the wire protocol (`docs/PROTOCOL.md`), the Rhino-build
-landmines (`AGENTS.md`), working examples, and the offline Rhino.Python
-doc mirror. Install it into OpenCode's global skills directory:
+The agent-facing guidance ships **inside the plugin** (`skill/` in
+this repo): the payload rules, the wire protocol (`docs/PROTOCOL.md`),
+the Rhino-build landmines (`AGENTS.md`), working examples, and the
+offline Rhino.Python doc mirror. On setup the plugin registers the
+skill with OpenCode via `ctx.skill.transform` — installing the plugin
+installs the skill automatically. If a skill with the same ID is
+already available (e.g. a manual skills-directory install), the
+plugin leaves it alone.
 
-```bash
-# copy the skill directory (from the rhino-sock-skill repo) into:
-~/.config/opencode/skills/rhino-sock-skill/
-```
-
-The installed copy's `SKILL.md` is adapted for OpenCode (tools-first;
-the Python CLI is the fallback), while `AGENTS.md`, `docs/`, and
+The bundled `SKILL.md` is adapted for OpenCode (tools-first; the
+Python CLI is the fallback), while `AGENTS.md`, `docs/`, and
 `examples/` are shared verbatim with the pi package.
 
 ## Quickstart
@@ -109,10 +107,11 @@ npm run typecheck
 Layout:
 
 ```
-src/index.ts    Plugin entry (registers the rhino namespace)
+src/index.ts    Plugin entry (registers the rhino namespace + the skill)
 src/tools.ts    One tool per rhino-sock-skill command
 src/client.ts   Wire-protocol client (net, no framing)
-test/           Mock-server tests for the client and the tools
+skill/          Bundled companion skill (auto-registered on setup)
+test/           Mock-server tests for the client, tools, and skill
 ```
 
 ## License

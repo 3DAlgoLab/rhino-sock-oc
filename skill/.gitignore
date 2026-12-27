@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Editor / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Agent session state
+.pi-lens.json
+.rlm
+
+# Captures & models (keep the repo light; commit deliberately)
+examples/*.jpg
+examples/*.png
+examples/*.3dm

@@ -11,6 +11,9 @@ async function loadTools(options: Record<string, unknown> = {}) {
   const namespaces: string[] = [];
   const fakeCtx = {
     options,
+    skill: {
+      transform: async () => ({ dispose: async () => {} }),
+    },
     tool: {
       transform: async (
         callback: (editor: {

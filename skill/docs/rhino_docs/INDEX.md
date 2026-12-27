@@ -1,0 +1,223 @@
+# Rhino.Python Guides — local index
+
+Local mirror of https://developer.rhino3d.com/guides/rhinopython/ (source: github.com/mcneel/developer.rhino3d.com, branch main, 2026-08-29).
+
+**Which section to use:**
+- `7/` = "Rhino.Python Version 7 Guides" (`since=7 until=8`) — **matches this project's Rhino 7 / IronPython 2.7 stack. Prefer these.**
+- Top-level = current guides (Rhino 5→8+, includes Python 3 / Rhino 8 pages).
+
+Machine-readable: `INDEX.json` (same directory).
+
+## (top-level)
+
+- **[Rhino.Python Version 7 Guides](7_section.md)** — https://developer.rhino3d.com/guides/rhinopython/7/
+    - Quickly add functionality to Rhino or automate repetitive tasks.
+- **[Rhino.Python Guides](_index.md)** — https://developer.rhino3d.com/guides/rhinopython/
+    - Quickly add functionality to Rhino or automate repetitive tasks
+- **[APIs Available to Python](apis-for-python.md)** — https://developer.rhino3d.com/guides/rhinopython/apis-for-python/
+    - This guide covers the APIs available to Python in Rhino.
+    - sections: Overview · RhinoScriptSyntax · RhinoCommon · Common Python Modules · Python Package Index (PyPI) · Related Topics
+- **[Eto Controls in Python](eto-controls-python.md)** — https://developer.rhino3d.com/guides/rhinopython/eto-controls-python/
+    - Using the Eto dialog framework to create interface controls.
+    - sections: Buttons · Calendar · CheckBox · ColorPicker · ComboBox · DateTimePicker
+- **[Writing Custom Eto forms in Python](eto-forms-python.md)** — https://developer.rhino3d.com/guides/rhinopython/eto-forms-python/
+    - Using the Eto dialog framework to create custom dialogs.
+    - sections: Overview · The Eto framework · Imports · SampleEtoRoomNumber dialog class · The script that will be using the dialog. · Check to see if this file is being executed as the "main" python
+- **[Eto Layouts in Rhino.Python](eto-layouts-python.md)** — https://developer.rhino3d.com/guides/rhinopython/eto-layouts-python/
+    - Using the Eto DynamicLayout to organize controls.
+    - sections: Dynamic Layout · AddRow Method · Vertical Break · None spacer · Add Separate Row · Additional Samples
+- **[Custom GhPython Baking Component](ghpython-bake.md)** — https://developer.rhino3d.com/guides/rhinopython/ghpython-bake/
+    - Use GhPython to create custom baking components.
+    - sections: Basic GHPython Component · The Python code · Advanced Options for Baking · Next Steps · Related Topics
+- **[Node in Code from Python.](ghpython-call-components.md)** — https://developer.rhino3d.com/guides/rhinopython/ghpython-call-components/
+    - It is possible to call a Grasshopper component from inside a Python script.
+    - sections: Components As functions from GhPython · Node in code from rhino.Python · Related Topics
+- **[Creating Global Sticky Variables](ghpython-global-sticky.md)** — https://developer.rhino3d.com/guides/rhinopython/ghpython-global-sticky/
+    - Create a variable that sticks around for other components.
+    - sections: Related Topics
+- **[GhPython Common Questions and Answers](ghpython-question-answer.md)** — https://developer.rhino3d.com/guides/rhinopython/ghpython-question-answer/
+    - Here are the most common questions and answers about GhPython.
+    - sections: Related Topics
+- **[Grasshopper data trees and Python](grasshopper-datatrees-and-python.md)** — https://developer.rhino3d.com/guides/rhinopython/grasshopper-datatrees-and-python/
+    - This guide describes how to use data trees in Python.
+    - sections: Data trees, technically · Coding against the DataTree class · A simpler way, coding against lists of lists · Complete sample · Source & Q&A
+- **[Hacking and Testing latest Atom rhino-python package](hacking-atom.md)** — https://developer.rhino3d.com/guides/rhinopython/hacking-atom/
+    - This guide describes how to run and test the latest Atom rhino-python package.
+    - sections: Notes on the Rhino Python Search Paths toolbar:
+- **[Rhino.Python 101](primer-101_section.md)** — https://developer.rhino3d.com/guides/rhinopython/primer-101/
+    - A full course on Rhino.Python
+- **[Python 3 in Rhino](python-3-in-rhino.md)** — https://developer.rhino3d.com/guides/rhinopython/python-3-in-rhino/
+    - A brief description of this feature
+- **[Canceling a Python script in Rhino](python-canceling-scripts.md)** — https://developer.rhino3d.com/guides/rhinopython/python-canceling-scripts/
+    - This guide demonstrates how to cancel a Python script in Rhino.
+    - sections: Related Topics
+- **[Python Code Conventions](python-code-conventions.md)** — https://developer.rhino3d.com/guides/rhinopython/python-code-conventions/
+    - This guide provides an overview of Python coding conventions.
+    - sections: Overview · Names and Capitalization · Comments in Python · My first comment · this is a second line to this comment · use multiple hash characters to make multiline comments
+- **[Python Conditionals](python-conditionals.md)** — https://developer.rhino3d.com/guides/rhinopython/python-conditionals/
+    - This guide is an survey of Python conditional statements.
+    - sections: Overview · Related Topics
+- **[How to read and write a CSV files](python-csv-file.md)** — https://developer.rhino3d.com/guides/rhinopython/python-csv-file/
+    - Use Python to read and write comma-delimited files.
+    - sections: Reading into a list · Check to see if this file is being executed as the "main" python · script instead of being used as a module by some other python script · This allows us to use the module which ever way we want. · Reading into a dictionary · print(row)
+- **[Python Data Types](python-datatypes.md)** — https://developer.rhino3d.com/guides/rhinopython/python-datatypes/
+    - This guide is an overview of Python Data Types.
+    - sections: Overview · Numbers · String · List · Tuple · Dictionary
+- **[Python Dictionaries](python-dictionaries.md)** — https://developer.rhino3d.com/guides/rhinopython/python-dictionaries/
+    - This guide discusses using Python's Dictionary object.
+    - sections: Overview · Creating Dictionaries · Adding Values · Removing Values · Counting Values · Get Values for Key
+- **[Using Python Dictionary as a database](python-dictionary-database.md)** — https://developer.rhino3d.com/guides/rhinopython/python-dictionary-database/
+    - This guide discusses using Python's Dictionary object to access nested data.
+    - sections: Overview · Creating a Key:Value datastore · Accessing the Datastore · Here is a method to find and change a value in the database.
+- **[VBScript Err Objects](python-err-objects.md)** — https://developer.rhino3d.com/guides/rhinopython/python-err-objects/
+    - This guide discusses the VBScript Err object.
+    - sections: Overview · Details · Using On Error · Structured Exception Handling
+- **[Python Looping](python-looping.md)** — https://developer.rhino3d.com/guides/rhinopython/python-looping/
+    - This guide is an overview of looping through Python code.
+    - sections: Overview · For Loop · While Loop · Nested Loops · Related Topics
+- **[Module Libraries in Python](python-modules.md)** — https://developer.rhino3d.com/guides/rhinopython/python-modules/
+    - This guide covers the various ways to import modules Python in Rhino.
+    - sections: Overview · RhinoScriptSyntax · RhinoCommon · Common Python Modules · Python Package Index (PyPI) · Related Topics
+- **[Python Operators](python-operators.md)** — https://developer.rhino3d.com/guides/rhinopython/python-operators/
+    - This guide is an overview of Python operators.
+    - sections: Overview · Operator Precedence · Considerations · Related Topics
+- **[Calling Overloaded Methods from Python](python-overloads.md)** — https://developer.rhino3d.com/guides/rhinopython/python-overloads/
+    - This guide discusses calling overloaded methods with IronPython.
+    - sections: Problem · More Information · Example
+- **[Using Python Packages](python-packages.md)** — https://developer.rhino3d.com/guides/rhinopython/python-packages/
+    - This guide covers the various ways to install packages in Python for Rhino.
+    - sections: Built-in Modules · Local Modules · Python Package Index (PyPI) · r: numpy · requirements: numpy · r: numpy
+- **[Python Procedures](python-procedures.md)** — https://developer.rhino3d.com/guides/rhinopython/python-procedures/
+    - This guide discusses Python procedures.
+    - sections: Overview · Import Modules · Common Modules · User-Defined Procedures · Use this code to call the Celsius function · Getting Data In and Out
+- **[Generating Random Numbers in Python](python-random-number.md)** — https://developer.rhino3d.com/guides/rhinopython/python-random-number/
+    - This guide discusses using Python to generate random numbers in a certain range.
+    - sections: Overview · Simple Random numbers · Advanced Random numbers · Choosing Randomly · Os and System Random · Related Links
+- **[How to read and write a simple file](python-reading-writing.md)** — https://developer.rhino3d.com/guides/rhinopython/python-reading-writing/
+    - Use Python to read and write files.
+    - sections: Reading a file · Import points from a text file · Check to see if this file is being executed as the "main" python · script instead of being used as a module by some other python script · This allows us to use the module which ever way we want. · Writing a file
+- **[Providing Arguments for By-Reference Parameters](python-reference.md)** — https://developer.rhino3d.com/guides/rhinopython/python-reference/
+    - This guide discusses calling methods with by-ref parameters with IronPython.
+    - sections: Overview · More Information · Example
+- **[VBScript RegExp Objects](python-regexp-objects.md)** — https://developer.rhino3d.com/guides/rhinopython/python-regexp-objects/
+    - This guide discusses the VBScript RegExp object.
+    - sections: Overview · Using RegExp · Regular Expression syntax · RegExp Example · The .Replace Method
+- **[Creating a script and module](python-remote-local-module.md)** — https://developer.rhino3d.com/guides/rhinopython/python-remote-local-module/
+    - How to create a Python definition that is both a importable module and a script.
+    - sections: Overview · A complete script example · Create a circle from a center point and a circumference. · Check to see if this file is being executed as the "Main" python · script instead of being used as a module by some other python script · This allows us to use the module which ever way we want.
+- **[Colors in Python](python-rhinoscriptsyntax-color.md)** — https://developer.rhino3d.com/guides/rhinopython/python-rhinoscriptsyntax-color/
+    - This guide provides an overview of a RhinoScriptSyntax Color type in Python.
+    - sections: Colors · Related Topics
+- **[RhinoScriptSyntax in Python](python-rhinoscriptsyntax-introduction.md)** — https://developer.rhino3d.com/guides/rhinopython/python-rhinoscriptsyntax-introduction/
+    - This guide provides an overview of the RhinoScriptSyntax in Python.
+    - sections: Overview · Importing RhinoScriptSyntax · Geometry
+- **[Line and Plane Methods](python-rhinoscriptsyntax-line-plane-methods.md)** — https://developer.rhino3d.com/guides/rhinopython/python-rhinoscriptsyntax-line-plane-methods/
+    - This guide provides an overview of the rhinoscriptsytntax Line and Plane methods.
+    - sections: Line and Plane Methods · Related Topics
+- **[Lines in Python](python-rhinoscriptsyntax-line.md)** — https://developer.rhino3d.com/guides/rhinopython/python-rhinoscriptsyntax-line/
+    - This guide provides an overview of a RhinoScriptSytntax Line Geometry in Python.
+    - sections: Lines · Related Topics
+- **[List of Points in Python](python-rhinoscriptsyntax-list-points.md)** — https://developer.rhino3d.com/guides/rhinopython/python-rhinoscriptsyntax-list-points/
+    - This guide provides an overview of a rhinoscriptsyntax list of Point Geometry in Python.
+    - sections: Lists of Points · Related Topics
+- **[Rhino NURBS Geometry Overview](python-rhinoscriptsyntax-nurbs.md)** — https://developer.rhino3d.com/guides/rhinopython/python-rhinoscriptsyntax-nurbs/
+    - This guide provides an introduction to Rhino's NURBS Geometry from a Python perspective.
+    - sections: Overview · Related Topics
+- **[Rhino objects in Python](python-rhinoscriptsyntax-objects.md)** — https://developer.rhino3d.com/guides/rhinopython/python-rhinoscriptsyntax-objects/
+    - This guide provides an overview of RhinoScriptSyntax Object Geometry in Python.
+    - sections: Objects · Geometry and Attributes · Example · Related Topics
+- **[Planes in Python](python-rhinoscriptsyntax-plane.md)** — https://developer.rhino3d.com/guides/rhinopython/python-rhinoscriptsyntax-plane/
+    - This guide provides an overview of RhinoScriptSyntax Plane Geometry in Python.
+    - sections: Planes · Related Topics
+- **[Point and Vector Methods](python-rhinoscriptsyntax-point-vector-methods.md)** — https://developer.rhino3d.com/guides/rhinopython/python-rhinoscriptsyntax-point-vector-methods/
+    - This guide provides an overview of the RhinoScriptSytntax Point and Vector methods.
+    - sections: Point  & Vector Methods · Related Topics
+- **[Points in Python](python-rhinoscriptsyntax-points.md)** — https://developer.rhino3d.com/guides/rhinopython/python-rhinoscriptsyntax-points/
+    - This guide provides an overview of the RhinoScriptSyntax Point Geometry in Python.
+    - sections: Points · Related Topics
+- **[Vectors in Python](python-rhinoscriptsyntax-vectors.md)** — https://developer.rhino3d.com/guides/rhinopython/python-rhinoscriptsyntax-vectors/
+    - This guide provides an overview of RhinoScriptSyntax Vector Geometry in Python.
+    - sections: Vectors · A base point · A vector with a direction of 2 units in the X direction · Setting the coordinate of point1 to to units more in the X direction. · point1 + vector1 = [1+2, 1+0, 1+0] = [3,1,1] · Related Topics
+- **[Running a Python script in Rhino](python-running-scripts.md)** — https://developer.rhino3d.com/guides/rhinopython/python-running-scripts/
+    - This guide demonstrates how to run a Python script in Rhino.
+    - sections: Running Scripts · RunPythonScript operation · Scripting the RunPythonScript command · Assigning the RunPythonScript command to a button. · Related Topics
+- **[Python Scripting in Rhino](python-script-introduction.md)** — https://developer.rhino3d.com/guides/rhinopython/python-script-introduction/
+    - This guide provides an overview of the scripting with Python in Rhino.
+    - sections: Introduction · Getting help
+- **[Python Basic Syntax](python-statements.md)** — https://developer.rhino3d.com/guides/rhinopython/python-statements/
+    - This guide presents an overview of Python syntax.
+    - sections: Overview · End of Statements
+- **[How to get user input in a script](python-user-input.md)** — https://developer.rhino3d.com/guides/rhinopython/python-user-input/
+    - How to prompt the user for input into a script.
+    - sections: Overview · The GET methods · GetReal prompts on the command line with optional defaults and a minimum allowable value · Special Dialogs · File System dialogs · [Eto Custom Dialog Framework](/guides/rhinopython/eto-forms-python/)
+- **[Custom information on objects](python-user-text.md)** — https://developer.rhino3d.com/guides/rhinopython/python-user-text/
+    - How to create and access customer user text with Python.
+    - sections: User Text · Overview · GetReal prompts on the command line with optional defaults and a minimum allowable value · Dialog Methods · File System dialogs · Related Topics
+- **[Python Variables](python-variables.md)** — https://developer.rhino3d.com/guides/rhinopython/python-variables/
+    - This guide provides an overview of Python variables.
+    - sections: Overview · Declaration · Naming Restrictions · Scope & Lifetime · Assigning Values · Scalar Variables & Lists
+- **[Where to find help...](python-where-to-find-help.md)** — https://developer.rhino3d.com/guides/rhinopython/python-where-to-find-help/
+    - sections: Forums: · General References for Python: · Common Exceptions/Errors: · Syntax & Programming Reminders: · Related Topics
+- **[How to use JSON](python-xml-json.md)** — https://developer.rhino3d.com/guides/rhinopython/python-xml-json/
+    - How to format in JSON or XML.
+    - sections: JSON in Python · Writing a JSON file · If the file name exists, write a JSON string into the file. · Reading JSON
+- **[Using RhinoCommon from Python](using-rhinocommon-from-python.md)** — https://developer.rhino3d.com/guides/rhinopython/using-rhinocommon-from-python/
+    - This brief guide cover using RhinoCommon from Python.
+    - sections: Overview · Create an instance of a GetPoint class and add a delegate for the DynamicDraw event
+- **[What is Rhino.Python?](what-is-rhinopython.md)** — https://developer.rhino3d.com/guides/rhinopython/what-is-rhinopython/
+    - This guide is an overview of Python in Rhino.
+    - sections: What is Python? · Why Python? · Where can you use Python in Rhino? · Related Topics
+- **[Your First Python Script in Rhino](your-first-python-script-in-rhino-windows.md)** — https://developer.rhino3d.com/guides/rhinopython/your-first-python-script-in-rhino-windows/
+    - This guide demonstrates how to create Python scripts in Rhino.
+    - sections: The Complete Script · The HelloWorld Function · Related Topics
+
+## 7
+
+- **[Creating Rhino Commands Using Python](7/creating-rhino-commands-using-python.md)** — https://developer.rhino3d.com/guides/rhinopython/7/creating-rhino-commands-using-python/
+    - This guide demonstrates how to create Rhino commands from Python scripts.
+    - sections: Overview · Windows · Mac
+- **[An Overview of the GhPython Component](7/ghpython-component.md)** — https://developer.rhino3d.com/guides/rhinopython/7/ghpython-component/
+    - The GhPython component is the key to working with Python in Grasshopper.
+    - sections: Component Details · Input parameters · Output parameters · Out parameter · Advanced Input Properties · Next Steps
+- **[An Overview of the GhPython Editor](7/ghpython-editor.md)** — https://developer.rhino3d.com/guides/rhinopython/7/ghpython-editor/
+    - This guide looks at the details of the GhPython Editor.
+    - sections: Inside the script component · Editor Interface · Example Script · sample script to show how to use this component and the rhinoscriptsyntax · Next Steps · Related Topics
+- **[1 What's it all about?](7/primer-101/1-whats-it-all-about.md)** — https://developer.rhino3d.com/guides/rhinopython/7/primer-101/1-whats-it-all-about/
+    - sections: 1.1 Macros · 1.2 Scripts · 1.3 Scripts · Next Steps
+- **[3 Script Anatomy](7/primer-101/3-script-anatomy.md)** — https://developer.rhino3d.com/guides/rhinopython/7/primer-101/3-script-anatomy/
+    - sections: 3.1 Programming in Rhino · 3.2 The bones · 3.3 The guts · 3.4 The skin · 3.5 The Debugger · Next Steps
+- **[Editing a Python script in Rhino 7](7/python-editing-scripts.md)** — https://developer.rhino3d.com/guides/rhinopython/7/python-editing-scripts/
+    - This guide demonstrates how to edit a Python script in Rhino.
+    - sections: Editing Scripts · The RhinoPythonScript Editor · The Code Editor · The Method Browser · The Status Bar · The Toolbar
+- **[Troubleshooting GHPython Install Rhino 7](7/python-troubleshooting-install.md)** — https://developer.rhino3d.com/guides/rhinopython/7/python-troubleshooting-install/
+    - sections: Problem: · Solution:
+- **[Your First Python Script in Grasshopper for 7](7/your-first-python-script-in-grasshopper.md)** — https://developer.rhino3d.com/guides/rhinopython/7/your-first-python-script-in-grasshopper/
+    - This manual is for Grasshopper users who would like to create their own custom scripts using Grasshopper for Rhino.
+    - sections: Introduction · Where to find the script components · The HelloWorld Script · Related Topics
+- **[Your First Python Script in Rhino (Mac)](7/your-first-python-script-in-rhino-mac.md)** — https://developer.rhino3d.com/guides/rhinopython/7/your-first-python-script-in-rhino-mac/
+    - This guide covers the basics of getting started writing Python in Rhino for Mac.
+    - sections: Running a Python script · Editing a Python Script · Related Topics
+- **[Your First Python Script in Rhino 7 (Windows)](7/your-first-python-script-in-rhino-windows.md)** — https://developer.rhino3d.com/guides/rhinopython/7/your-first-python-script-in-rhino-windows/
+    - This guide demonstrates how to create Python scripts in Rhino for Windows.
+    - sections: The Complete Script · The HelloWorld Function · Related Topics
+
+## primer-101
+
+- **[1 What's it all about?](primer-101/1-whats-it-all-about.md)** — https://developer.rhino3d.com/guides/rhinopython/primer-101/1-whats-it-all-about/
+    - sections: 1.1 Macros · 1.2 Scripts · 1.3 Running Scripts · Next Steps
+- **[2 Python Essentials](primer-101/2-python-essentials.md)** — https://developer.rhino3d.com/guides/rhinopython/primer-101/2-python-essentials/
+    - sections: 2.1 Language Origin · 2.2 Flow Control · 2.3 Variable Data · Next Steps
+- **[3 Script Anatomy](primer-101/3-script-anatomy.md)** — https://developer.rhino3d.com/guides/rhinopython/primer-101/3-script-anatomy/
+    - sections: 3.1 Programming in Rhino · 3.2 The Bones · 3.3 The Guts · 3.4 The Skin · 3.5 The Editor · Next Steps
+- **[4 Operators and Functions](primer-101/4-operators-and-functions.md)** — https://developer.rhino3d.com/guides/rhinopython/primer-101/4-operators-and-functions/
+    - sections: 4.1 What on Earth are they and why should I care? · 4.2 Careful... · 4.3 Logical Operators · 4.4 Functions and Procedures · 4.5 Mutability · Next Steps
+- **[5 Conditional Statements](primer-101/5-conditional-execution.md)** — https://developer.rhino3d.com/guides/rhinopython/primer-101/5-conditional-execution/
+    - sections: 5.1 What if? · 5.2 Looping · 5.3 Conditional Loops · Iteratively scale down a curve until it becomes shorter than a certain length · 5.4 Incremental Loops · Draw a sine wave using points
+- **[6 Tuples, Lists, and Dictionaries](primer-101/6-tuples-lists-dictionaries.md)** — https://developer.rhino3d.com/guides/rhinopython/primer-101/6-tuples-lists-dictionaries/
+    - sections: 6.1 Tuples · This returns 12345 - the first value inside the Tuple · This returns (12345, 54321, 'hello!') - all of the values within the Tuple · 6.2 Lists · This returns 5 - the first element (0th item) in the list · This returns [5,6] - the entire contents of the list myList
+- **[7 Classes](primer-101/7-classes.md)** — https://developer.rhino3d.com/guides/rhinopython/primer-101/7-classes/
+    - sections: 7.1 Class Syntax · Next Steps
+- **[8 Geometry](primer-101/8-geometry.md)** — https://developer.rhino3d.com/guides/rhinopython/primer-101/8-geometry/
+    - sections: 8.1 The openNURBS™ Kernel · 8.2 Objects in Rhino · 8.3 Points and Pointclouds · 8.4 Lines and Polylines · 8.5 Planes · 8.6 Circles, Ellipses, and Arcs
+- **[Where to find help...](primer-101/where-to-find-help.md)** — https://developer.rhino3d.com/guides/rhinopython/primer-101/where-to-find-help/
+    - sections: Forums: · General References for Python: · Common Exceptions/Errors: · Syntax & Programming Reminders: · Related Topics

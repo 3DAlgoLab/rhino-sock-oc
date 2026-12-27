@@ -1,0 +1,23 @@
+[project]
+name = "rhino-sock-skill"
+version = "0.2.1"
+description = "rhino-sock-skill: drive a live Rhino (CAD) instance over one TCP JSON socket — full control, no MCP. Agent skill for pi / Prime Agent."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "3DAlgoLab"}]
+dependencies = []
+
+[project.scripts]
+# Subcommand CLI (argparse), usable in any Python:  rhino-sock-skill ping
+rhino-sock-skill = "rhino_sock_skill.__main__:main"
+# Prime Agent kernel CLI, derived from run()'s signature (rlm.skill:cli).
+# Name must match the skill import name exactly.
+rhino_sock_skill = "rlm.skill:cli"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/rhino_sock_skill"]

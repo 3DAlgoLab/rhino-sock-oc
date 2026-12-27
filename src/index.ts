@@ -14,9 +14,22 @@
 //   plugins: [ { "package": "...", "options": { "host": "...", "port": 9876 } } ]
 //   RHINO_SOCK_HOST / RHINO_SOCK_PORT
 
-import { Plugin } from "@opencode/plugin";
+import * as fs from "node:fs";
+import * as path from "node:path";
+import { fileURLToPath } from "node:url";
+import { Plugin, Skill } from "@opencode/plugin";
 import { DEFAULT_HOST, DEFAULT_PORT } from "./client.js";
 import { buildTools, type RhinoDefaults } from "./tools.js";
+
+/** The companion skill's ID — the same as the directory name it ships in. */
+export const SKILL_ID = "rhino-sock-skill";
+export const SKILL_DESCRIPTION =
+  "Drive a live Rhino 3D CAD instance (Rhino 7 / IronPython 2.7) over one plain TCP JSON socket — query scene/layers/objects, run arbitrary RhinoCommon Python, capture the viewport, open/save .3dm files, and drive Rhino's command line. No MCP, no HTTP. Use when a task must model, inspect, modify, or verify geometry inside a running Rhino, or when the user mentions rhino-sock-skill, rhino_server, .3dm modeling, or the Rhino Python editor.";
+
+/** Directory of the skill bundled with this plugin (package root / skill). */
+export function skillDir(): string {
+  return path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "skill");
+}
 
 function resolveDefaults(options: Record<string, unknown>): RhinoDefaults {
   const host =
@@ -39,6 +52,23 @@ export default Plugin.define({
     const defaults = resolveDefaults(
       (ctx.options ?? {}) as Record<string, unknown>,
     );
+    // Install the companion skill automatically: register the SKILL.md
+    // bundled with this package. If a skill with the same ID is already
+    // available (e.g. a skills-directory install), leave it alone.
+    await ctx.skill.transform((editor) => {
+      if (editor.get(SKILL_ID)) return;
+      const skillPath = path.join(skillDir(), "SKILL.md");
+      if (!fs.existsSync(skillPath)) return;
+      editor.add({
+        id: Skill.ID.make(SKILL_ID),
+        name: Skill.Name.make(SKILL_ID),
+        description: SKILL_DESCRIPTION,
+        autoinvoke: true,
+        path: Skill.Info.fields.path.make(skillPath),
+        content: fs.readFileSync(skillPath, "utf-8"),
+      });
+    });
+
     await ctx.tool.transform((editor) => {
       editor.namespace({
         name: "rhino",

@@ -22,7 +22,8 @@
     ".": "./src/index.ts"
   },
   "files": [
-    "src"
+    "src",
+    "skill"
   ],
   "scripts": {
     "test": "bun test",
